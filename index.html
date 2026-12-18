@@ -1,0 +1,39 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Store</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <h1>My Store</h1>
+        <nav>
+            <button id="allProducts">Все товары</button>
+            <button id="favoritesBtn">Избранное (<span id="favoritesCount">0</span>)</button>
+        </nav>
+    </header>
+
+    <main>
+        <section class="controls">
+            <input type="text" id="searchInput" placeholder="Поиск товаров...">
+            <select id="categoryFilter">
+                <option value="">Все категории</option>
+            </select>
+        </section>
+
+        <p id="counter">Товаров: 0</p>
+
+        <div id="message"></div>
+
+        <section id="products" class="products"></section>
+
+        <section id="details" class="details"></section>
+    </main>
+
+    <script type="module" src="js/main.js"></script>
+</body>
+</html>
